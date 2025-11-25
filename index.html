@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Order App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2 class="logo">Food<span>Hub</span></h2>
+    <button id="open-cart" class="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>Delicious Food Delivered Fast</h1>
+    <p>Choose from our best dishes and place your order instantly.</p>
+  </section>
+
+  <!-- FOOD GRID -->
+  <section class="food-section">
+    <div class="food-card">
+      <img src="https://i.imgur.com/Hi4J4Qp.png" alt="Burger" />
+      <h3>Cheese Burger</h3>
+      <p>₹120</p>
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="food-card">
+      <img src="https://i.imgur.com/UsC0K2K.png" alt="Pizza" />
+      <h3>Veg Pizza</h3>
+      <p>₹250</p>
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="food-card">
+      <img src="https://i.imgur.com/GLW5bD0.png" alt="Noodles" />
+      <h3>Chicken Noodles</h3>
+      <p>₹180</p>
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <div class="food-card">
+      <img src="https://i.imgur.com/KqO2kJE.png" alt="Fries" />
+      <h3>French Fries</h3>
+      <p>₹90</p>
+      <button class="add-btn">Add to Cart</button>
+    </div>
+  </section>
+
+  <!-- CART SIDEBAR -->
+  <div id="cart-panel" class="cart-panel">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart">✖</button>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="cart-footer">
+      <h3>Total: ₹<span id="total-price">0</span></h3>
+      <button id="order-btn" class="order-btn">Place Order</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
